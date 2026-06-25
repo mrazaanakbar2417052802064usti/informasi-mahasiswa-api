@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nama": "Razaan",
+    "informasi": "NIM: 231001001 - Teknik Informatika",
+    "kontak": "razaan@student.ac.id"
+  },
+  {
+    "id": 2,
+    "nama": "Nico",
+    "informasi": "NIM: 231001002 - Sistem Informasi",
+    "kontak": "nico@student.ac.id"
+  },
+  {
+    "id": 3,
+    "nama": "Fajrin",
+    "informasi": "NIM: 231001003 - Teknik Informatika",
+    "kontak": "fajrin@student.ac.id"
+  },
+  {
+    "id": 4,
+    "nama": "Ammar",
+    "informasi": "NIM: 231001004 - Teknik Komputer",
+    "kontak": "ammar@student.ac.id"
+  },
+  {
+    "id": 5,
+    "nama": "Agung",
+    "informasi": "NIM: 231001005 - Sistem Informasi",
+    "kontak": "agung@student.ac.id"
+  },
+  {
+    "id": 6,
+    "nama": "Zaky",
+    "informasi": "NIM: 231001006 - Teknik Informatika",
+    "kontak": "zaky@student.ac.id"
+  }
+]
